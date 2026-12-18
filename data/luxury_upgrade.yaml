@@ -1,6 +1,6 @@
 title: ラグジュアリーアップグレード
 category: upgrade
-last_checked: 2026-07-24
+last_checked: 2026-12-18
 source: https://www.member.myluxurycard.co.jp/serviceinfo/dining/luxuryupgrade
 venues:
   - active: true
@@ -27,6 +27,15 @@ venues:
     region: "関東"
     benefit: "ディナーコース （お一人様税込33,000円）をご予約のLC会員様に限り、ウェルカムドリンクをお一人様1杯ずつプレゼント。"
     hours: "ディナー 18:00～22:30／原則3日前までにコンシェルジュ経由で要予約"
+  - active: true
+    name: "RainDrop-ginza"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/raindrop-ginza
+    area: "銀座"
+    prefecture: "東京都"
+    region: "関東"
+    benefit: "ルイ13世マリアージュSPコースを通常80,000円のところ会員限定で1名70,000円（税・チャージ込）。他特典との併用不可"
+    hours: "16:00〜26:00（L.O.25:00）／コンシェルジュ経由は原則3日前まで。店舗案内は前日までに要予約、当日予約は電話で要確認"
+    address: "東京都中央区銀座7-6-19ソワレ・ド・銀座弥生ビル2F"
   - active: true
     name: "銀座　加藤牛肉店"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%8A%80%E5%BA%A7%E3%80%80%E5%8A%A0%E8%97%A4%E7%89%9B%E8%82%89%E5%BA%97
@@ -204,7 +213,7 @@ venues:
     benefit: "est　10品コース（お一人様あたり35,000円 税・サ料込）をLCコンシェルジュ経由でご予約いただくと、LCロゴ入り特製グラスで世界的に高い評価を得ている「ルイ13世」を、お一人様につき1杯プレゼントいたします。"
     hours: "18:00 ～ LO 20:00／原則3日前までにコンシェルジュ経由で要予約"
     notice: "本優待の提供を一時停止中"
-  - active: true
+  - active: false
     name: "イル・リストランテ ニコ・ロミート"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%82%A4%E3%83%AB%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%83%86-%E3%83%8B%E3%82%B3%E3%83%BB%E3%83%AD%E3%83%9F%E3%83%BC%E3%83%88
     area: "八重洲"
@@ -262,7 +271,7 @@ venues:
     region: "関東"
     benefit: "朝食ビュッフェを、通常8,855円（税・サ料込）のところ、約10％OFFの7,969円（税・サ料込）にてご利用いただけます。／※お席は2時間制となります。ご入店時間によっては滞在時間が短くなること、あらかじめご了承くださいませ。／※他の特典や割引、各種宿泊パッケージとの併用は致しかねます。／※お席のご指定はご要望に添えない場合もございます。／※テラス席も含め店内は全て禁煙席となっております為、喫煙は所定の場所にてお願い致します。／※特典はラグジュアリーカード会員(本会員様・家族カード会員様)とご同伴者様のみとなります。／※お支払いはラグジュアリーカードをご利用ください。／※繁忙時（クリスマス、年末年始、GW、お盆など）、イベント等開催の場合はご利用いただけない場合がございます。予めご了承ください。／※本特典は有効期限内であっても予告なしに変更、終了する場合がございます。／※ラグジュアリーカード合同会社は本サービスの提供、その他施設の提供するサービスにおいて発生した損害について、免責とさせていただきます。"
     hours: "7:00～11:00（LO 10:30 ）／原則3日前までにコンシェルジュ経由で要予約"
-  - active: true
+  - active: false
     name: "イタリアンダイニング「ケシキ」 / マンダリン オリエンタル 東京"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E3%80%8C%E3%82%B1%E3%82%B7%E3%82%AD%E3%80%8D-%2F-%E3%83%9E%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3-%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB-%E6%9D%B1%E4%BA%AC
     area: "日本橋"
@@ -270,6 +279,7 @@ venues:
     region: "関東"
     benefit: "4品のディナーコース（税込9,900円）を5品のディナーコース（税込11,000円）にアップグレードいたします。／サービス料（15％）は別途頂戴いたします。／組数制限：ー"
     hours: "17:00 ～ 21:00（LO20:30）／原則3日前までにコンシェルジュ経由で要予約"
+    notice: "本優待は2025年10月31日をもって終了いたします。"
   - active: true
     name: "銀座 五明"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%8A%80%E5%BA%A7-%E4%BA%94%E6%98%8E
@@ -302,7 +312,7 @@ venues:
     region: "関東"
     benefit: "お昼は25,000円~（税・サ別）をご注文または夜はおまかせ（金額はLCコンシェルジュ要お問い合わせ） をご注文の会員様に限り、季節に合わせました「食前酒と前菜一品」をご提供いたします。／組数制限：ー"
     hours: "ランチ11:30〜14:00/ 夕食 18:00〜22:00 （※ご予約のみ）／原則3日前までにコンシェルジュ経由で要予約"
-  - active: true
+  - active: false
     name: "オリエンタルラウンジ / マンダリン オリエンタル 東京"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8-%2F-%E3%83%9E%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3-%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB-%E6%9D%B1%E4%BA%AC
     area: "日本橋"
@@ -310,6 +320,7 @@ venues:
     region: "関東"
     benefit: "通常のアフタヌーンティにファーストドリンクとしてスパークリングワインをご用意いたします。／※1予約当たり4名様までご利用いただけます。／※ノンアルコールドリンクへの変更も可能です。／組数制限：ー"
     hours: "アフタヌーンティー：12:00～17:30 (ラストオーダー17:00)／原則3日前までにコンシェルジュ経由で要予約"
+    notice: "本優待は2025年10月31日をもって終了いたします。"
   - active: true
     name: "Plaiga TOKYO （プレーガトウキョウ）"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/plaiga-tokyo-%EF%BC%88%E3%83%97%E3%83%AC%E3%83%BC%E3%82%AC%E3%83%88%E3%82%A6%E3%82%AD%E3%83%A7%E3%82%A6%EF%BC%89
@@ -380,8 +391,8 @@ venues:
     area: "銀座"
     prefecture: "東京都"
     region: "関東"
-    benefit: "28,000円(税サ別)のみ、グラスシャンパン(ノンアルコール可)をご提供いたします。／組数制限：ー"
-    hours: "ディナー：18:00〜／原則3日前までにコンシェルジュ経由で要予約"
+    benefit: "30,000円または45,000円（税・サ料10％別）のコース予約でグラスシャンパン1杯（ノンアルコール可）"
+    hours: "月〜土17:30〜23:00（日・祝定休）／原則3日前までにコンシェルジュ経由で要予約"
   - active: true
     name: "ベンジャミンステーキハウス東京ガーデンテラス紀尾井町店 (BENJAMIN STEAK HOUSE KIOICHO)"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%9F%E3%83%B3%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%83%8F%E3%82%A6%E3%82%B9%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%83%86%E3%83%A9%E3%82%B9%E7%B4%80%E5%B0%BE%E4%BA%95%E7%94%BA%E5%BA%97-(benjamin-steak-house-kioicho)
@@ -420,7 +431,7 @@ venues:
     area: "横浜"
     prefecture: "神奈川県"
     region: "関東"
-    benefit: "A. 13,000円コース(通常15,000円)にてご用意いたします。／B. 16,000円コース(通常18,000円)にてご用意いたします。／さらに女性の方には、AとBのコース共にフルーツ盛り合わせをご提供いたします。／※価格は税・サービス料込みです。／組数制限：ー"
+    benefit: "対象コースが2,000円引き。ビスタ14,950円→12,950円、ボヤージュ18,400円→16,400円（税・サービス料込）"
     hours: "17:30 ～ LOコース21:00、アラカルトと飲み物21:30／原則3日前までにコンシェルジュ経由で要予約"
   - active: true
     name: "Terroir愛と胃袋"
@@ -708,8 +719,8 @@ venues:
     area: "ハワイ"
     prefecture: "ハワイ州"
     region: "ハワイ"
-    benefit: "シェフのおまかせコース15皿(US150ドル ハワイ州税・チップ別)をご注文の会員様に限り、ウェルカムドリンクをご提供いたします。／※当面の間、ウェルカムドリンクはノンアルコール類のみとなります。／アルコール類はBYOB(Bring Your Own Beverage)スタイルでご自身でご持参ください。"
-    hours: "一部 17:00〜19:00、二部 20:00〜22:00／原則3日前までにコンシェルジュ経由で要予約"
+    benefit: "シェフのおまかせコース15皿(US180ドル ハワイ州税・チップ別)をご注文の会員様に限り、ウェルカムドリンクをご提供いたします。／※当面の間、ウェルカムドリンクはノンアルコール類のみとなります。／アルコール類はBYOB(Bring Your Own Beverage)スタイルでご自身でご持参ください。"
+    hours: "一部 17:00〜19:00、二部 20:00〜22:00（日・月定休）／原則3日前までにコンシェルジュ経由で要予約"
   - active: true
     name: "Taormina Sicilian Cuisine"
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/taormina-sicilian-cuisine
