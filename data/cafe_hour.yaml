@@ -1,6 +1,6 @@
 title: カフェアワー
 category: cafe
-last_checked: 2026-07-23
+last_checked: 2026-12-18
 source: https://www.member.myluxurycard.co.jp/serviceinfo/dining/cafe
 venues:
   - active: true
@@ -50,7 +50,7 @@ venues:
     prefecture: 東京都
     region: 関東
     benefit: ドリップ、アメリカーノ、ストリーマーラテ、紅茶から1杯無料。Black Diamond・Goldは1日1回、Blackは月1回、Titaniumは四半期に1回
-    hours: 全日 8:30〜19:00
+    hours: 全日 8:30〜20:00
   - active: true
     name: カフェ＆バーWONDERFUL LIFE
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%82%AB%E3%83%95%E3%82%A7%EF%BC%86%E3%83%90%E3%83%BCwonderful-life
@@ -65,9 +65,8 @@ venues:
     area: 紀尾井町
     prefecture: 東京都
     region: 関東
-    benefit: クラシックアフタヌーンティーをLC会員価格で提供。平日5,400円、土日祝6,300円（税込・サービス料別）
-    hours: 平日 14:00以降／土日祝 15:30以降
-    notice: 2026年7月25日〜10月2日は改装工事のため優待利用不可
+    benefit: "クラシックアフタヌーンティーを1名6,000円（税込・サ料15%別）で提供。2名以上、同伴者3名まで、中学生以上。本会員が全員分を支払い"
+    hours: "平日14:00〜16:00入店、2時間制（18:00まで）"
   - active: true
     name: Slow Rush Coffee
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/slow-rush-coffee
@@ -110,6 +109,7 @@ venues:
     hours: Black Diamond・Gold・Blackは毎日、Titaniumは月〜木／17:00〜20:00（LO 19:30）
   - active: true
     name: コンラッド大阪
+    notice: 2026年12月1日〜31日は優待提供を一時停止
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%82%B3%E3%83%B3%E3%83%A9%E3%83%83%E3%83%89%E5%A4%A7%E9%98%AA
     area: 中之島
     prefecture: 大阪府
@@ -147,7 +147,7 @@ venues:
     prefecture: 福岡県
     region: 九州
     benefit: 対象ドリンク1杯無料。Black Diamond・Goldは毎日、Blackは月2回、Titaniumは月1回
-    hours: 平日 9:00〜17:00／土日祝 9:00〜19:00
+    hours: 10:00〜19:00（L.O.18:45）
   - active: true
     name: NOAM
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/noam
@@ -166,6 +166,7 @@ venues:
     hours: 全日 11:00〜17:00（LO 16:30、定休日・店舗休日を除く）
   - active: true
     name: A LONG VACATION.（オールデイダイニング）
+    notice: 2026年12月19日〜2027年1月7日は年末年始のため優待利用不可
     official_url: https://www.member.myluxurycard.co.jp/diningdetail/a-long-vacation
     area: 那覇
     prefecture: 沖縄県

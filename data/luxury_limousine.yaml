@@ -1,11 +1,11 @@
 title: ラグジュアリーリムジン
 category: limousine
-last_checked: 2026-07-24
+last_checked: 2026-12-18
 source: https://www.member.myluxurycard.co.jp/serviceinfo/dining/limousine
 venues:
   - active: true
     name: "無垢"
-    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%80%90260424%E3%80%91%E7%84%A1%E5%9E%A2
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E7%84%A1%E5%9E%A2
     area: "西麻布"
     prefecture: "東京都"
     region: "関東"
@@ -21,6 +21,7 @@ venues:
     hours: "火、水、木、金／各日 17:30／20:30 開始（いずれも一斉スタート）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "銀座凛にしむら"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%8A%80%E5%BA%A7%E5%87%9B%E3%81%AB%E3%81%97%E3%82%80%E3%82%89
     area: "銀座"
     prefecture: "東京都"
     region: "関東"
@@ -36,10 +37,11 @@ venues:
     hours: "17:00～21:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "le sputnik （ル スプートニク）"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/le-sputnik-%EF%BC%88%E3%83%AB-%E3%82%B9%E3%83%97%E3%83%BC%E3%83%88%E3%83%8B%E3%82%AF%EF%BC%89
     area: "六本木"
     prefecture: "東京都"
     region: "関東"
-    benefit: "対象コース（ディナーコース：21,780円（税込・サ料10%別））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
+    benefit: "対象コース（ディナーコース：27,500円（税・サ料込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
     hours: "18:00 - 20:30 (Lo) / 23:00 (Close)／利用希望日時の72時間前までにコンシェルジュ経由で要予約／キャンセル料　前日：コース金額の50%、 当日：コース料理の100%／アレルギー食材が多い方やベジタリアン、グルテンフリーの方、重篤な乳糖不耐症を抱えている方はご予約をお断りすることがございます。"
   - active: true
     name: "EMPIRE STEAK HOUSE ROPPONGI（エンパイアステーキハウス六本木）"
@@ -51,6 +53,7 @@ venues:
     hours: "ディナー 平日・金・土17:00～23:30（LO：Food 22:30/Drink 23:00）/ 日・祝日　17:00～23:00（LO：Food 22:00/Drink 22:30）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "La BOMBANCE（ラ・ボンバンス）"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/la-bombance%EF%BC%88%E3%83%A9%E3%83%BB%E3%83%9C%E3%83%B3%E3%83%90%E3%83%B3%E3%82%B9%EF%BC%89
     area: "西麻布"
     prefecture: "東京都"
     region: "関東"
@@ -58,6 +61,7 @@ venues:
     hours: "適用時間はコンシェルジュへ確認／利用希望日時の72時間前までにコンシェルジュ経由で要予約／キャンセル料に関してはご予約人数分のお料理代を右記の通りご負担いただきます。（3日前50% / 前日100%）"
   - active: true
     name: "日本料理 晴山"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86-%E6%99%B4%E5%B1%B1
     area: "三田"
     prefecture: "東京都"
     region: "関東"
@@ -73,6 +77,7 @@ venues:
     hours: "18:00～20:00の間のご予約／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※前日キャンセル お料理代金の50% 当日キャンセル お料理代の100%"
   - active: true
     name: "銀座 小十"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%8A%80%E5%BA%A7-%E5%B0%8F%E5%8D%81
     area: "銀座"
     prefecture: "東京都"
     region: "関東"
@@ -80,6 +85,7 @@ venues:
     hours: "18:00～LO20:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※全席禁煙／※中学生以上利用可／※個室料（2名で利用時）15000円"
   - active: true
     name: "Nabeno-Ism（ナベノ－イズム）"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/nabeno-ism%EF%BC%88%E3%83%8A%E3%83%99%E3%83%8E%EF%BC%8D%E3%82%A4%E3%82%BA%E3%83%A0%EF%BC%89
     area: "浅草"
     prefecture: "東京都"
     region: "関東"
@@ -87,6 +93,7 @@ venues:
     hours: "18:00～LO21:00（23:00クローズ）、日曜ディナー18:00〜LO19:30(22:00クローズ)／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関しては、ご予約人数様分のお料理代金をご負担いただきます（3日前～2日前 50％　前日・当日100％）"
   - active: true
     name: "明寂 （Myoujyaku）"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/myoujyaku
     area: "西麻布"
     prefecture: "東京都"
     region: "関東"
@@ -108,7 +115,7 @@ venues:
     region: "関東"
     benefit: "対象コース（マグロ極コース：38,500円（税込・サ料10%別））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
     hours: "月曜～土曜、祝日（日曜のみ店休）／1部　18:00～19:30（1時間30分）／2部　20:00～21:30（1時間30分）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
-  - active: true
+  - active: false
     name: "CEDROS"
     area: "代官山"
     prefecture: "東京都"
@@ -118,13 +125,15 @@ venues:
     notice: "店舗閉店に伴い、本優待は2026年7月31日をもって終了"
   - active: true
     name: "乃木坂しん"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E4%B9%83%E6%9C%A8%E5%9D%82%E3%81%97%E3%82%93
     area: "乃木坂"
     prefecture: "東京都"
     region: "関東"
-    benefit: "対象コース（ディナーコース：25,000円（税・サ料10%別）〜／※季節や仕入れ状況により追加料金（5,000円～10,000円）を頂戴する場合がございます。）の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
+    benefit: "対象コース（ディナーコース：26,000円（税・サ料10%別）〜／※季節や仕入れ状況により追加料金（5,000円～10,000円）を頂戴する場合がございます。）の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
     hours: "18:00～LO21:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関しまして、前日50%、当日100%のご予約人数様分のお料理代金をご負担いただきます。"
   - active: true
     name: "青華こばやし"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%9D%92%E8%8F%AF%E3%81%93%E3%81%B0%E3%82%84%E3%81%97
     area: "曙橋駅"
     prefecture: "東京都"
     region: "関東"
@@ -140,6 +149,7 @@ venues:
     hours: "ディナー：17:00～21:00（ＬＯ19：00）／利用希望日時の72時間前までにコンシェルジュ経由で要予約／全席禁煙／お子様の年齢制限：有（昼0歳から利用可　平日夜のみ15歳～）／お子様メニュー：有"
   - active: true
     name: "銀座 安達直人"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%8A%80%E5%BA%A7-%E5%AE%89%E9%81%94%E7%9B%B4%E4%BA%BA
     area: "銀座"
     prefecture: "東京都"
     region: "関東"
@@ -147,6 +157,7 @@ venues:
     hours: "18:00～LO23:00（土曜18:00～LO22:00）／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関しては右記の内容にて、ご予約人数様分のお料理代金をご負担いただきます（前日・当日100%）"
   - active: true
     name: "茶禅華"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E8%8C%B6%E7%A6%85%E8%8F%AF
     area: "広尾"
     prefecture: "東京都"
     region: "関東"
@@ -170,6 +181,7 @@ venues:
     hours: "18:00〜22:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "寛幸"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E5%AF%9B%E5%B9%B8
     area: "東銀座"
     prefecture: "東京都"
     region: "関東"
@@ -185,6 +197,7 @@ venues:
     hours: "17:30～LO20:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "Florilege"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/florilege
     area: "虎ノ門"
     prefecture: "東京都"
     region: "関東"
@@ -200,6 +213,7 @@ venues:
     hours: "18:00～LO20:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセル料に関してはご予約人数様分のお料理代を右記の通りご負担いただきます（前日・当日100%）"
   - active: true
     name: "レフェルヴェソンス"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%83%AC%E3%83%95%E3%82%A7%E3%83%AB%E3%83%B4%E3%82%A7%E3%82%BD%E3%83%B3%E3%82%B9
     area: "西麻布"
     prefecture: "東京都"
     region: "関東"
@@ -207,6 +221,7 @@ venues:
     hours: "ランチ 11:30-15:30 (LO 12:30)　木・金・土曜日／ディナー 18:00-23:30 (LO 20:00)　火～土曜日／定休日 毎週日曜日・月曜日／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関してはご予約人数様分のお料理代金をご負担いただきます（1週間前から50% / 当日100%）"
   - active: true
     name: "Sudachi（スダチ）"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/sudachi%EF%BC%88%E3%82%B9%E3%83%80%E3%83%81%EF%BC%89
     area: "南青山"
     prefecture: "東京都"
     region: "関東"
@@ -214,6 +229,7 @@ venues:
     hours: "18:00～LO21:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約／キャンセル料に関してはご予約人数分のお料理代を右記の通りご負担いただきます。（3日前～前日50％、当日100％）"
   - active: true
     name: "食文化サロン 白金劉安（ショクブンカサロン シロカネリュウアン）"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%A3%9F%E6%96%87%E5%8C%96%E3%82%B5%E3%83%AD%E3%83%B3-%E7%99%BD%E9%87%91%E5%8A%89%E5%AE%89%EF%BC%88%E3%82%B7%E3%83%A7%E3%82%AF%E3%83%96%E3%83%B3%E3%82%AB%E3%82%B5%E3%83%AD%E3%83%B3-%E3%82%B7%E3%83%AD%E3%82%AB%E3%83%8D%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%A2%E3%83%B3%EF%BC%89
     area: "白金台"
     prefecture: "東京都"
     region: "関東"
@@ -253,6 +269,7 @@ venues:
     hours: "適用時間はコンシェルジュへ確認／利用希望日時の72時間前までにコンシェルジュ経由で要予約／メニューは仕入状況等により変更となる場合がございます。"
   - active: true
     name: "河文"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E6%B2%B3%E6%96%87
     area: "名古屋・栄"
     prefecture: "愛知県"
     region: "東海"
@@ -272,10 +289,11 @@ venues:
     area: "高岳"
     prefecture: "愛知県"
     region: "東海"
-    benefit: "対象コース（ディナーコース：27,830円（税・サ料込）または 33,880円（税・サ料込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
+    benefit: "対象コース（ディナーコース：29,040円（税・サ料込）または 35,090円（税・サ料込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
     hours: "17:30～22:00（LO20:00）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "祇園　松田屋"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E7%A5%87%E5%9C%92%E3%80%80%E6%9D%BE%E7%94%B0%E5%B1%8B
     area: "祇園・岡崎・北白川"
     prefecture: "京都府"
     region: "関西"
@@ -291,6 +309,7 @@ venues:
     hours: "17:30～LO19:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関しては右記の内容にて、キャンセル料をご予約人数様分のお料理代金をご負担いただきます（前日50%、当日100%）"
   - active: true
     name: "炭火割烹いふき"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E7%82%AD%E7%81%AB%E5%89%B2%E7%83%B9%E3%81%84%E3%81%B5%E3%81%8D
     area: "祇園・岡崎・北白川"
     prefecture: "京都府"
     region: "関西"
@@ -298,6 +317,7 @@ venues:
     hours: "17：00～23：00（LO21：30）／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセル料に関してはご予約人数分のお料理代を右記の通りご負担いただきます。1週間前から100%発生 ※発生時は銀行振り込み"
   - active: true
     name: "にくの匠 三芳"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%81%AB%E3%81%8F%E3%81%AE%E5%8C%A0-%E4%B8%89%E8%8A%B3
     area: "祇園（京都）"
     prefecture: "京都府"
     region: "関西"
@@ -321,6 +341,7 @@ venues:
     hours: "17:00～最終入店19:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関しては右記の内容にて、ご予約人数様分のお料理代金をご負担いただきます（当日100%）"
   - active: true
     name: "ristorante NAKAMOTO"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/ristorante-nakamoto
     area: "宇治・南山城"
     prefecture: "京都府"
     region: "関西"
@@ -336,6 +357,7 @@ venues:
     hours: "ディナー 火曜〜土曜 18:00 - 21:30（LO20:30）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "一子相伝なかむら"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E4%B8%80%E5%AD%90%E7%9B%B8%E4%BC%9D%E3%81%AA%E3%81%8B%E3%82%80%E3%82%89
     area: "烏丸御池（京都）"
     prefecture: "京都府"
     region: "関西"
@@ -383,6 +405,7 @@ venues:
     hours: "ディナー 17:30 – 21:00（LO20:00）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "焼肉矢澤 京都"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E7%84%BC%E8%82%89%E7%9F%A2%E6%BE%A4-%E4%BA%AC%E9%83%BD
     area: "御所・二条城・烏丸"
     prefecture: "京都府"
     region: "関西"
@@ -398,6 +421,7 @@ venues:
     hours: "2部制　①18:00-20:15　②20:30- 23:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "御二九と八さい はちべー"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E5%BE%A1%E4%BA%8C%E4%B9%9D%E3%81%A8%E5%85%AB%E3%81%95%E3%81%84-%E3%81%AF%E3%81%A1%E3%81%B9%E3%83%BC
     area: "柳小路（京都）"
     prefecture: "京都府"
     region: "関西"
@@ -405,10 +429,11 @@ venues:
     hours: "17:00～21:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※キャンセルに関してはご予約人数様分のお料理代金をご負担いただきます（4～5日前50％、3日前～前日80％、当日100％）"
   - active: true
     name: "Reine des prés"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/reine-des-pr%C3%A9s
     area: "御所・二条城・烏丸"
     prefecture: "京都府"
     region: "関西"
-    benefit: "対象コース（おまかせコース：18,000円/ 24,000円（税・サ込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
+    benefit: "対象コース（おまかせコース：24,200円（税・サ込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
     hours: "ディナー: 18:00 ～ 23:00（LO19:00）／利用希望日時の72時間前までにコンシェルジュ経由で要予約／1日3組／※キャンセル料に関してはご予約人数分のお料理代を右記の通りご負担いただきます。前日・当日はご予約合計金額の100％を頂戴しております。"
   - active: true
     name: "cenci"
@@ -420,6 +445,7 @@ venues:
     hours: "ディナー 18:00〜LO19:00／21:30（close）／利用希望日時の72時間前までにコンシェルジュ経由で要予約"
   - active: true
     name: "レストラン ラ シーム"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3-%E3%83%A9-%E3%82%B7%E3%83%BC%E3%83%A0
     area: "大阪"
     prefecture: "大阪府"
     region: "関西"
@@ -427,6 +453,7 @@ venues:
     hours: "18:30～LO20:00までのご都合の良いお時間)／利用希望日時の72時間前までにコンシェルジュ経由で要予約／キャンセル料に関してはご予約人数様分のお料理代を右記の通りご負担いただきます（前日・当日100％）"
   - active: true
     name: "鮨ほしやま"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E9%AE%A8%E3%81%BB%E3%81%97%E3%82%84%E3%81%BE
     area: "曾根崎新地（大阪）"
     prefecture: "大阪府"
     region: "関西"
@@ -446,7 +473,7 @@ venues:
     area: "中之島"
     prefecture: "大阪府"
     region: "関西"
-    benefit: "対象コース（ディナーコース：関西ローカルガストロノミー 19,000円（税・サ料込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
+    benefit: "対象コース（ディナーコース：関西ローカルガストロノミー 18,500円（税・サ料込））の予約で、Black Diamond／Goldは往路または復路、Blackは往路の片道ハイヤー送迎"
     hours: "ディナー：【水曜〜日曜】17:30～LO20:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／1組（4名様まで）／キャンセルポリシー：3日前〜100%／ご予約の内容に変更がある場合、前日までに必ずご連絡ください。／テーブル席 40席(個室1室、8名含む)、カウンター席9席"
   - active: true
     name: "蔵 - 鉄板焼&寿司"
@@ -458,6 +485,7 @@ venues:
     hours: "ディナー：【日～金】17:30～LO20:30／利用希望日時の72時間前までにコンシェルジュ経由で要予約／1組（4名様まで）／キャンセルポリシー：3日前から100%キャンセル料を頂戴いたします。／ご予約の内容に変更がある場合、前日までに必ずご連絡ください。／鉄板カウンター:32席（個室1室、8名含む）/寿司カウンター：9席／※繁忙時（クリスマス、年末年始、GW、お盆など）、イベント等開催の場合はご利用いただけない場合がございます。予めご了承ください。"
   - active: true
     name: "すし処 広川"
+    official_url: https://www.member.myluxurycard.co.jp/diningdetail/%E3%81%99%E3%81%97%E5%87%A6-%E5%BA%83%E5%B7%9D
     area: "京橋（大阪）"
     prefecture: "大阪府"
     region: "関西"
@@ -477,5 +505,5 @@ venues:
     area: "ハワイ"
     prefecture: "ハワイ州"
     region: "ハワイ"
-    benefit: "対象コース（シェフのおまかせコース：$150 (ハワイ州税・チップ別)）の予約で、レストランへの片道ハイヤー送迎またはHiBusトロリー1日乗車券"
+    benefit: "対象コース（シェフのおまかせコース：$180 (ハワイ州税・チップ別)）の予約で、レストランへの片道ハイヤー送迎またはHiBusトロリー1日乗車券"
     hours: "一部 17:00〜19:00、二部 20:00〜22:00／利用希望日時の72時間前までにコンシェルジュ経由で要予約／※アルコール類はBYOB(Bring Your Own Beverage)スタイルでご自身でご持参ください。"
